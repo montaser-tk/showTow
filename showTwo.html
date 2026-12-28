@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Show Two</title>
+    <link rel="stylesheet"href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<style>
+*{
+    padding: 0px;
+    margin: 0px ;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    }
+.one{
+    text-align: center;
+    width: 900px;
+    margin: 20px auto 60px;
+    max-width: 92%;
+}    
+.title{
+    font-size: 38px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin-bottom: 22px;
+}  
+.text1  {
+    font-size: 20px;
+    line-height: 1.5rem;
+    color: #222;
+}
+.text2  {
+    font-size: 20px;
+    margin-top: 22px;
+    color: #222;
+
+}
+.card{
+    display: grid;
+    grid-template-columns: repeat(3,320px);
+    justify-content: space-between;
+    max-width: 95%;
+    width: 1115px;
+    margin: 0 auto 40px;
+    gap: 30px;
+
+}
+.box{
+    background-color: #fff;
+    border: 1px solid #e2e2e2;
+    border-top: 3px solid #d99b38;
+    border-radius: 5px;
+    height: 510px;
+    padding: 30px 25px;
+    box-shadow: 0px 2px 5px rgb(0,0,0,0.05);
+
+}
+.box h2 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+    margin-top: 6px;
+    margin-bottom: 20px;
+    color: #111;
+}
+.box p {
+    font-size: 17px;
+    line-height: 1.5;
+    color: #222;
+    margin-bottom: 23px;
+}
+.line{
+    width: 65px;
+    height: 4px;
+     background-color: #d6a34e;
+    margin: 10px auto 20px;
+}
+.icon{
+    text-align: center;
+    font-size: 40px;
+    color: #111;
+    margin-bottom: 26px;
+}
+@media (max-width: 1150px) {
+    .card {
+        grid-template-columns: repeat(2, minmax(280px, 1fr));
+        justify-content: center;
+    }
+}
+
+@media (max-width: 700px) {
+    .card {
+        grid-template-columns: 1fr;
+        width: 92%;
+    }
+
+    .box {
+        width: 100%;
+        min-height: auto;
+    }
+}
+</style>
+<body>
+    <section class="one">
+        <h2 class="title">ABOUT US</h2>
+    <p class="text1">
+        Here at ForestMatters we do our best to reduce deforestation and restore natural habitat 
+        by planting trees and maintaining current forests, 
+        protecting our planet is a serious bussniess and to insure
+         that we all have a bright future we need your help to achieve our mission.
+    </p>
+    <p class="text2">Read below for ways to support us.</p>
+    </section>
+    
+
+    <section class="card">
+        <div class="box">
+        <h2>Volunteer Program</h2>
+                <div class="icon">
+                    <i class="fa-solid fa-hand-holding-heart"></i>
+                </div>
+
+                <div class="line"></div>
+                <p>
+                Join as a volunteer and decide how you could help,
+                we usually need volunteers for the physical work,
+                digging planting and also we need people to organize events.
+                </p>
+                <p>
+                    we need all the help we can get so if you want to volunteer and
+                    help in a different way we are happy to hear your suggestions.
+                </p>
+        </div> 
+        
+        <div class="box">
+            <h2>Donations Program</h2>
+          <div class="icon">
+                <i class="fa-solid fa-circle-dollar-to-slot"></i>
+          </div>
+
+        <div class="line"></div>
+        <p>
+        We accept donations to supprot our continues work 
+        we have a lot of different expenses to cover and you as a doner 
+        you could pick which line of work you would like to support
+        </p>
+        <p>
+            every penny counts and is used for our cause, 
+            our transperincy is imporatnt so we publish detalied 
+            reports of our expensies all the time
+        </p>
+        </div>
+       
+        <div class="box">
+             <h2>Advertisement</h2>
+         <div class="icon">
+            <i class="fa-solid fa-share-nodes"></i>
+        </div>
+
+        <div class="line"></div>
+        <p>
+       Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam accumsan sollicitudin magna vitae hendrerit.
+        Aenean aliquet, ex a molestie consequat, tortor est lobortis justo, ut scelerisque nisl lectus lacinia lorem. 
+        Fusce in lacus in nunc placerat egestas. 
+       In hac habitasse platea dictumst. Pturpis ligula, ut pulvinar eros fringilla id.
+        </p>
+        </div>
+
+
+        
+</body>
+</html>
